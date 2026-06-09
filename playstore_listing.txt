@@ -1,0 +1,88 @@
+# SPELLTIDE — GOOGLE PLAY STORE LISTING
+# Bundle: com.hilaryinov.spelltide
+https://hilary-innovations.github.io/wordrift/spelltide_privacy_policy.html
+#═══════════════════════════════════════════
+
+APP TITLE (50 chars max)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SpellTide: Word Scramble Puzzle Game
+
+SHORT DESCRIPTION (80 chars max)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Ride the tide of words! Unscramble, chain & blitz across 21 categories.
+
+LONG DESCRIPTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🌊 SpellTide — Ride the Wave. Spell the Word.
+
+The tide brings letters in — you have to unscramble them before the next wave hits. SpellTide is a refreshing word puzzle with ocean-cool visuals and tidal gameplay.
+
+─────────────────────────────────────
+🎮 THREE TIDE MODES
+─────────────────────────────────────
+
+🧩 CLASSIC TIDE — Dive into any of 21 categories and unscramble 100 words per session. Always fresh, always shuffled.
+
+⛓ CHAIN SURGE — Words flow like water — each answer's last letter starts the next word. Lose all lives and the tide wins.
+
+⚡ BLITZ WAVE — 60 seconds of wave after wave of scrambled words. Freeze the tide, build combos, chase records.
+
+─────────────────────────────────────
+✅ FEATURES
+─────────────────────────────────────
+• 3,000+ words across 21 categories
+• Ocean blue theme — clean, crisp, beautiful
+• Wave tiles that surge your score 2x
+• Combo streaks with tide multipliers
+• Hint & Shuffle power-ups
+• Coin rewards earned every session
+• Fully offline — play anywhere
+• 100% free — no ads ever
+
+─────────────────────────────────────
+📚 21 CATEGORIES
+─────────────────────────────────────
+Animals · Food · Sports · Science · Countries · Nature · Technology
+Emotions · Music · Travel · Movies · Mythology · Space · History
+Cooking · Fashion · Art · Body · Weather · Equipment · Professions
+
+The tide is rising. Can you spell fast enough? 🌊
+
+CATEGORY: Games > Word
+CONTENT RATING: Everyone (E) · IARC 3+
+PRICING: Free · No IAPs · No Ads
+
+CONTACT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Email: support@spelltide.app
+Privacy URL: https://spelltide.app/privacy
+
+WHAT'S NEW (v1.0)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎉 Welcome to SpellTide v1.0!
+• 3 modes: Classic, Chain & Blitz
+• 3,000+ words · 21 categories
+• Blast tiles, combos & coin system
+• Hint & Shuffle power-ups
+• Fully offline · No ads · 100% free
+Rate us if you enjoy it ⭐⭐⭐⭐⭐
+
+DATA SAFETY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Data collected: None
+Data shared: None
+Local storage only · Families Policy: YES
+
+PERMISSIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERNET — Flutter compatibility only
+VIBRATE  — Haptic feedback
+
+ASSETS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ icon.png          — 512×512 (assets/images/)
+✅ feature_image.png — 1024×500 (assets/images/)
+✅ privacy_policy.html — host and paste URL
+☐  Screenshots       — Min 2 required
+
+BUNDLE: com.spelltide.words · v1.0.0+1 · minSDK 21
